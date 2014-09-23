@@ -4,18 +4,25 @@
 
 ## Weekly Meetings (Fall 2014)
 
+We meet Mondays, 3-4pm, in either 340-L or 340-Q Ecology.
+
 ### Schedule at a glance
 
 Date   | Presenter | Topic
 -------|-----------|------
-22 Sep | Allison & Emma | Intro and goals
-29 Sep | Paul Nelson | ???
+22 Sep | Allison & Emma & Everyone | Intro and goals
+29 Sep | Paul Nelson | protective symbionts
 06 Oct | Jeremy Yoder |
 13 Oct | Jason Shapiro |
-20 Oct | Richard Barnes |
-27 Oct | Maria Rebolleda-Gomez |
-03 Nov | Jeannine Cavender-Bares |
-10 Nov | Rachel Hillmer |
+20 Oct | Richard Barnes | optimization in allocation models - individual & collective
+27 Oct | Maria Rebolleda-Gomez | adaptive dynamics / population dynamics model in dispersal and costs of multicellularity
+03 Nov | Jeannine Cavender-Bares | simple ecological models of seed dormancy consequences to generate hypotheses about conditions under which dormancy/non-dormancy evolves
+10 Nov | Rachel Hillmer | 
+17 Nov | any volunteers? |
+24 Nov | none | Thanksgiving Break
+01 Dec | Dudu Meireles | biogeography & phylogeny
+08 Dec | Mike Wells | Modeling the evolution of toleration of individuals and the evolution of components necessary for cooperative breeding
+15 Dec | any volunteers? |
 
 ### Information for presenters
 
