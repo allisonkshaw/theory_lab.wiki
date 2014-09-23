@@ -2,6 +2,8 @@
 
 [General information about our theory group is here.](http://eeg.github.io/theory_lab)
 
+[To present your work, sign up on the spreadsheet here.](https://docs.google.com/a/umn.edu/spreadsheets/d/11_JGMZdEAvOiPSJXFRL7ziXp_SZOE1LhVGsm4a_NqWc/edit#gid=0)
+
 ## Weekly Meetings (Fall 2014)
 
 We meet Mondays, 3-4pm, in either 340-L or 340-Q Ecology.
@@ -26,21 +28,17 @@ Date   | Presenter | Topic
 
 ### Information for presenters
 
-work in progress
+These are NOT meant to be polished presentations, but rather an update on work in progress ideally with questions to solicit feedback and stimulate discussion.
 
-projector available, but blackboard preferred
+A projector is available, but blackboard use is preferable.
 
-however you want to use the hour
-
-could email a blurb ahead of time
-
-bring cookies?
+Cookies are welcome!
 
 ### Details for specific weeks
 
 #### 29 Sep 2014
 
-Anything Paul wants to mention
+Anything Paul wants to mention?
 
 #### 22 Sep 2014
 
