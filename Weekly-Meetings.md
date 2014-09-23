@@ -1,6 +1,10 @@
-# Weekly Meetings (Fall 2014)
+# UMN Theoretical Biology
 
-## Schedule at a glance
+[General information about our theory group is here.](http://eeg.github.io/theory_lab)
+
+## Weekly Meetings (Fall 2014)
+
+### Schedule at a glance
 
 Date   | Presenter | Topic
 -------|-----------|------
@@ -13,7 +17,7 @@ Date   | Presenter | Topic
 03 Nov | Jeannine Cavender-Bares |
 10 Nov | Rachel Hillmer |
 
-## Information for presenters
+### Information for presenters
 
 work in progress
 
@@ -25,12 +29,12 @@ could email a blurb ahead of time
 
 bring cookies?
 
-## Details for specific weeks
+### Details for specific weeks
 
-### 29 Sep 2014
+#### 29 Sep 2014
 
 Anything Paul wants to mention
 
-### 22 Sep 2014
+#### 22 Sep 2014
 
 19 enthusiastic people!
