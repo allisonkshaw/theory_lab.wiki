@@ -13,9 +13,9 @@ We meet Mondays, 3-4pm, in either 340-L or 340-Q Ecology.
 Date   | Presenter | Topic
 -------|-----------|------
 22 Sep | Allison & Emma & Everyone | Intro and goals
-29 Sep | Paul Nelson | protective symbionts
+29 Sep | Paul Nelson | protective symbionts model
 06 Oct | Jeremy Yoder |
-13 Oct | Jason Shapiro |
+13 Oct | Jason Shapiro | evolution of genes encoded on mobile elements vs on chromosomes
 20 Oct | Richard Barnes | optimization in allocation models - individual & collective
 27 Oct | Maria Rebolleda-Gomez | adaptive dynamics / population dynamics model in dispersal and costs of multicellularity
 03 Nov | Jeannine Cavender-Bares | simple ecological models of seed dormancy consequences to generate hypotheses about conditions under which dormancy/non-dormancy evolves
