@@ -30,7 +30,7 @@ Date   | Location | Presenter | Topic
 
 These are NOT meant to be polished presentations, but rather an update on work in progress ideally with questions to solicit feedback and stimulate discussion.
 
-A projector is available, but blackboard use is preferable.
+A projector is available if necessary, but blackboard use is preferable.
 
 Cookies are welcome!
 
