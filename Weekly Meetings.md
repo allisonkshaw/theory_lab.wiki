@@ -21,7 +21,7 @@ Date   | Location | Presenter | Topic
 03 Nov | 340L | Jeannine Cavender-Bares | simple ecological models of seed dormancy consequences to generate hypotheses about conditions under which dormancy/non-dormancy evolves
 10 Nov | 340Q | Rachel Hillmer | 
 17 Nov | 340L | any volunteers? |
-24 Nov | none | Thanksgiving Break
+24 Nov |      | none | Thanksgiving Break
 01 Dec | 340Q | Dudu Meireles | biogeography & phylogeny
 08 Dec | 340L | Mike Wells | Modeling the evolution of toleration of individuals and the evolution of components necessary for cooperative breeding
 15 Dec | 340Q | any volunteers? |
@@ -36,9 +36,6 @@ Cookies are welcome!
 
 ### Details for specific weeks
 
-#### 29 Sep 2014
-
-Anything Paul wants to mention?
 
 #### 22 Sep 2014
 
