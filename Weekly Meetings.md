@@ -19,7 +19,7 @@ Date   | Location | Presenter | Topic
 20 Oct | 340L | Richard Barnes | optimization in allocation models - individual & collective
 27 Oct | 340Q | Maria Rebolleda-Gomez | adaptive dynamics / population dynamics model in dispersal and costs of multicellularity
 03 Nov | 340L | Jeannine Cavender-Bares | simple ecological models of seed dormancy consequences to generate hypotheses about conditions under which dormancy/non-dormancy evolves
-10 Nov | 340Q | Rachel Hillmer | 
+10 Nov | 340Q | Rachel Hillmer | Modeling dynamic hormone cross-talk during innate immunity in Arabidopsis
 17 Nov | 340L | any volunteers? |
 24 Nov |      | none | Thanksgiving Break
 01 Dec | 340Q | Dudu Meireles | biogeography & phylogeny
