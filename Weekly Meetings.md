@@ -14,7 +14,7 @@ Date   | Location | Presenter | Topic
 -------|----------|-----------|------
 22 Sep | 340L | Allison & Emma & Everyone | Intro and goals
 29 Sep | 340Q | Paul Nelson | protective symbionts model
-06 Oct | 340L | Jeremy Yoder |
+06 Oct | 340L | Jeremy Yoder |  population genetics model to compare two different theories of plant-rhizobium interaction
 13 Oct | 340Q | Jason Shapiro | evolution of genes encoded on mobile elements vs on chromosomes
 20 Oct | 340L | Richard Barnes | optimization in allocation models - individual & collective
 27 Oct | 340Q | Maria Rebolleda-Gomez | adaptive dynamics / population dynamics model in dispersal and costs of multicellularity
