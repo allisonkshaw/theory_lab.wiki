@@ -15,16 +15,16 @@ Date   | Location | Presenter | Topic
 22 Sep | 340L | Allison & Emma & Everyone | Intro and goals
 29 Sep | 340Q | Paul Nelson | protective symbionts model
 06 Oct | 340L | Jeremy Yoder |  population genetics model to compare two different theories of plant-rhizobium interaction
-13 Oct | 340Q | Jason Shapiro | evolution of genes encoded on mobile elements vs on chromosomes
-20 Oct | 340L | Richard Barnes | optimization in allocation models - individual & collective
-27 Oct | 340Q | Maria Rebolleda-Gomez | adaptive dynamics / population dynamics model in dispersal and costs of multicellularity
-03 Nov | 340L | Jeannine Cavender-Bares | simple ecological models of seed dormancy consequences to generate hypotheses about conditions under which dormancy/non-dormancy evolves
-10 Nov | 340Q | Rachel Hillmer | Modeling dynamic hormone cross-talk during innate immunity in Arabidopsis
-17 Nov | 340L | any volunteers? |
+13 Oct |  | Jason Shapiro | evolution of genes encoded on mobile elements vs on chromosomes
+20 Oct |  | Richard Barnes | optimization in allocation models - individual & collective
+27 Oct |  | Maria Rebolleda-Gomez | adaptive dynamics / population dynamics model in dispersal and costs of multicellularity
+03 Nov |  | Jeannine Cavender-Bares | simple ecological models of seed dormancy consequences to generate hypotheses about conditions under which dormancy/non-dormancy evolves
+10 Nov |  | Rachel Hillmer | Modeling dynamic hormone cross-talk during innate immunity in Arabidopsis
+17 Nov |  | any volunteers? |
 24 Nov |      | none | Thanksgiving Break
-01 Dec | 340Q | Dudu Meireles | biogeography & phylogeny
-08 Dec | 340L | Mike Wells | Modeling the evolution of toleration of individuals and the evolution of components necessary for cooperative breeding
-15 Dec | 340Q | any volunteers? |
+01 Dec |  | Dudu Meireles | biogeography & phylogeny
+08 Dec |  | Mike Wells | Modeling the evolution of toleration of individuals and the evolution of components necessary for cooperative breeding
+15 Dec |  | any volunteers? |
 
 ### Information for presenters
 
