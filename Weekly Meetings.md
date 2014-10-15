@@ -33,10 +33,3 @@ These are NOT meant to be polished presentations, but rather an update on work i
 A projector is available if necessary, but blackboard use is preferable.
 
 Cookies are welcome!
-
-### Details for specific weeks
-
-
-#### 22 Sep 2014
-
-19 enthusiastic people!
