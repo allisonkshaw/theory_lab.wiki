@@ -24,7 +24,7 @@ Date   | Location | Presenter | Topic
 24 Nov |      | none | Thanksgiving Break
 01 Dec |  | Dudu Meireles | biogeography & phylogeny
 08 Dec |  | Mike Wells | Modeling the evolution of toleration of individuals and the evolution of components necessary for cooperative breeding
-15 Dec |  | any volunteers? |
+15 Dec |  | Kristy Crouse |
 
 ### Information for presenters
 
