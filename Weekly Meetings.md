@@ -21,14 +21,14 @@ Date   | Location | Presenter | Topic
 03 Nov |  | Jeannine Cavender-Bares | simple ecological models of seed dormancy consequences to generate hypotheses about conditions under which dormancy/non-dormancy evolves
 10 Nov |  | Rachel Hillmer | Modeling dynamic hormone cross-talk during innate immunity in Arabidopsis
 17 Nov |  | any volunteers? |
-24 Nov |      | none | Thanksgiving Break
+24 Nov |  | none | Thanksgiving Break
 01 Dec |  | Dudu Meireles | biogeography & phylogeny
 08 Dec |  | Mike Wells | Modeling the evolution of toleration of individuals and the evolution of components necessary for cooperative breeding
 15 Dec |  | Kristy Crouse |
 
 ### Information for presenters
 
-These are NOT meant to be polished presentations, but rather an update on work in progress ideally with questions to solicit feedback and stimulate discussion.
+These are NOT meant to be polished presentations, but rather updates on work in progress, ideally with questions to solicit feedback and stimulate discussion.
 
 A projector is available if necessary, but blackboard use is preferable.
 
