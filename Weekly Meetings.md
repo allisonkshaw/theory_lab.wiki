@@ -18,8 +18,8 @@ Date   | Location | Presenter | Topic
 13 Oct | 340Q | Jason Shapiro | evolution of genes encoded on mobile elements vs on chromosomes
 20 Oct | 340L | Richard Barnes | optimization in allocation models - individual & collective
 27 Oct | 340L | Maria Rebolleda-Gomez | adaptive dynamics / population dynamics model in dispersal and costs of multicellularity
-03 Nov | 340Q | Jeannine Cavender-Bares | simple ecological models of seed dormancy consequences to generate hypotheses about conditions under which dormancy/non-dormancy evolves
-10 Nov |  | Rachel Hillmer | Modeling dynamic hormone cross-talk during innate immunity in Arabidopsis
+03 Nov | 340L | Jeannine Cavender-Bares | simple ecological models of seed dormancy consequences to generate hypotheses about conditions under which dormancy/non-dormancy evolves
+10 Nov | 340Q | Rachel Hillmer | Modeling dynamic hormone cross-talk during innate immunity in Arabidopsis
 17 Nov |  | Yaniv Brandvain | Distribution of admixture blocks in complex hybrid zones
 24 Nov |  | none | Thanksgiving Break
 01 Dec |  | Dudu Meireles | biogeography & phylogeny
