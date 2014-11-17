@@ -34,6 +34,8 @@ Date   | Location | Presenter | Topic
 
 These are NOT meant to be polished presentations, but rather updates on work in progress, ideally with questions to solicit feedback and stimulate discussion.
 
+Before you present, please think through what kind of feedback you would find most helpful and how you could steer the audience in that direction.  A good general strategy for conveying your vision is: (1) brief background on your question and its context, (2) a description of your model's components, drawn as a picture, and then (3) the model equations, written out on the blackboard as you explain them.
+
 A projector is available if necessary, but blackboard use is preferable.
 
 Cookies are welcome!
