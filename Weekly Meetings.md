@@ -24,9 +24,9 @@ Date   | Location | Presenter | Topic
 27 Oct | 340L | Maria Rebolleda-Gomez | adaptive dynamics / population dynamics model in dispersal and costs of multicellularity
 03 Nov | 340L | Jeannine Cavender-Bares | simple ecological models of seed dormancy consequences to generate hypotheses about conditions under which dormancy/non-dormancy evolves
 10 Nov | 340Q | Rachel Hillmer | Modeling dynamic hormone cross-talk during innate immunity in Arabidopsis
-17 Nov |  | Yaniv Brandvain | Distribution of admixture blocks in complex hybrid zones
+17 Nov | 340Q | Yaniv Brandvain | Distribution of admixture blocks in complex hybrid zones
 24 Nov |  | none | Thanksgiving Break
-01 Dec |  | Dudu Meireles | biogeography & phylogeny
+01 Dec | 340Q | Dudu Meireles | biogeography & phylogeny
 08 Dec |  | Mike Wells | Modeling the evolution of toleration of individuals and the evolution of components necessary for cooperative breeding
 15 Dec |  | Kristy Crouse |
 
