@@ -27,7 +27,7 @@ Date   | Location | Presenter | Topic
 17 Nov | 340Q | Yaniv Brandvain | Distribution of admixture blocks in complex hybrid zones
 24 Nov |  | none | Thanksgiving Break
 01 Dec | 340Q | Dudu Meireles | biogeography & phylogeny
-08 Dec |  | Mike Wells | Modeling the evolution of toleration of individuals and the evolution of components necessary for cooperative breeding
+08 Dec |  | Available | ???
 15 Dec |  | Kristy Crouse |
 
 ### Information for presenters
