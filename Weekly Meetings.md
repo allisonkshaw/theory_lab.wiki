@@ -28,7 +28,6 @@ Date   | Location | Presenter | Topic
 24 Nov |  | none | Thanksgiving Break
 01 Dec | 340Q | Dudu Meireles | Modeling the effects of historic climate change on the vicariance of temperate trees
 08 Dec | 340L | Allison Shaw | Recovery from parasites as a driver of seasonal migration [plus desserts]
-15 Dec |  | Kristy Crouse |
 
 ### Information for presenters
 
