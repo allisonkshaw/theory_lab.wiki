@@ -8,26 +8,28 @@ There is also a tab on that spreadsheet where you can introduce yourself to ever
 In addition to the official weekly meetings (below), we gather at noon on Thursdays in the alcove near 316 Ecology.
 Bring your lunch, and come join us to chat about work or whatever else.
 
-## Weekly Meetings (Fall 2014)
+## Weekly Meetings (Spring 2015)
 
-We meet Mondays, 3-4pm, in either 340-L or 340-Q Ecology.
+We meet Thursdays, 1-2pm, in either 340-L or 340-Q Ecology.
+(Except the first week, which is Monday 3-4pm.)
 
 ### Schedule at a glance
 
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
-22 Sep | 340L | Allison & Emma & Everyone | Intro and goals
-29 Sep | 340Q | Paul Nelson | protective symbionts model
-06 Oct | 340L | Jeremy Yoder |  population genetics model to compare two different theories of plant-rhizobium interaction
-13 Oct | 340Q | Jason Shapiro | evolution of genes encoded on mobile elements vs on chromosomes
-20 Oct | 340L | Richard Barnes | optimization in allocation models - individual & collective
-27 Oct | 340L | Maria Rebolleda-Gomez | adaptive dynamics / population dynamics model in dispersal and costs of multicellularity
-03 Nov | 340L | Jeannine Cavender-Bares | simple ecological models of seed dormancy consequences to generate hypotheses about conditions under which dormancy/non-dormancy evolves
-10 Nov | 340Q | Rachel Hillmer | Modeling dynamic hormone cross-talk during innate immunity in Arabidopsis
-17 Nov | 340Q | Yaniv Brandvain | Distribution of admixture blocks in complex hybrid zones
-24 Nov |  | none | Thanksgiving Break
-01 Dec | 340Q | Dudu Meireles | Modeling the effects of historic climate change on the vicariance of temperate trees
-08 Dec | 340L | Allison Shaw | Recovery from parasites as a driver of seasonal migration [plus desserts]
+02 Feb | 340Q | Kristy Crouse | Territory size and mortality from intergroup aggression
+12 Feb | 340Q | Lauren Sullivan | 
+19 Feb | 340L | Tanjona Ramiadantsoa |
+26 Feb | 340Q | Rachel Hillmer | Pattern-triggered immunity in _Arabidopsis_
+05 Mar | 340L | Siddharth Iyengar and Amy Kendig | Nutrient effects on plant viruses
+12 Mar | 340Q | Eli Swanson | Hormone-trait evolution
+19 Mar | none | spring break |
+26 Mar |      | TBD |
+02 Apr | 340Q | Frank Shaw | Temperature performance curves
+09 Apr |      | TBD | 
+16 Apr |      | TBD | 
+23 Apr |      | TBD | 
+30 Apr |      | TBD | 
 
 ### Information for presenters
 
