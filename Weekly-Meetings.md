@@ -17,6 +17,7 @@ We meet Thursdays, 1-2pm, in either 340-L or 340-Q Ecology.
 
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
+30 Jan | 340L | Welcome Week  | Come meet prospective EEB grad students and chat about theory
 02 Feb | 340Q | Kristy Crouse | Territory size and mortality from intergroup aggression
 12 Feb | 340Q | Lauren Sullivan | 
 19 Feb | 340L | Tanjona Ramiadantsoa |
