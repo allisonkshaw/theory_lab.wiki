@@ -11,14 +11,13 @@ Bring your lunch, and come join us to chat about work or whatever else.
 ## Weekly Meetings (Spring 2015)
 
 We meet Thursdays, 1-2pm, in either 340-L or 340-Q Ecology.
-(Except the first week, which is Monday 3-4pm.)
 
 ### Schedule at a glance
 
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
-30 Jan | 340L | Welcome Week  | Come meet prospective EEB grad students and chat about theory
-02 Feb | 340Q | Kristy Crouse | Territory size and mortality from intergroup aggression
+30 Jan 9:30am | 340L | Welcome Week  | Come meet prospective EEB grad students and chat about theory
+02 Feb 3pm | 340Q | Kristy Crouse | Territory size and mortality from intergroup aggression
 12 Feb | 340Q | Lauren Sullivan | 
 19 Feb | 340L | Tanjona Ramiadantsoa |
 26 Feb | 340Q | Rachel Hillmer | Pattern-triggered immunity in _Arabidopsis_
