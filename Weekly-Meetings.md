@@ -18,7 +18,7 @@ Date   | Location | Presenter | Topic
 -------|----------|-----------|------
 30 Jan 9:30am | 340L | Welcome Week  | Come meet prospective EEB grad students and chat about theory
 02 Feb 3pm | 340Q | Kristy Crouse | Territory size and mortality from intergroup aggression
-12 Feb | 340Q | Lauren Sullivan | 
+12 Feb | 340Q | Lauren Sullivan | Top-down and/or bottom-up effects on plant invasion
 19 Feb | 340L | Tanjona Ramiadantsoa |
 26 Feb | 340Q | Rachel Hillmer | Pattern-triggered immunity in _Arabidopsis_
 05 Mar | 340L | Siddharth Iyengar and Amy Kendig | Nutrient effects on plant viruses
@@ -37,6 +37,6 @@ These are NOT meant to be polished presentations, but rather updates on work in 
 
 Before you present, please think through what kind of feedback you would find most helpful and how you could steer the audience in that direction.  A good general strategy for conveying your vision is: (1) brief background on your question and its context, (2) a description of your model's components, drawn as a picture, and then (3) the model equations, written out on the blackboard as you explain them.
 
-A projector is available if necessary, but blackboard use is preferable.
+Blackboard use is preferable, but a projector is available if absolutely necessary.
 
 Cookies are welcome!
