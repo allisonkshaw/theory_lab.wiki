@@ -19,12 +19,12 @@ Date   | Location | Presenter | Topic
 30 Jan 9:30am | 340L | Welcome Week  | Come meet prospective EEB grad students and chat about theory
 02 Feb 3pm | 340Q | Kristy Crouse | Territory size and mortality from intergroup aggression
 12 Feb | 340Q | Lauren Sullivan | Top-down and/or bottom-up effects on plant invasion
-19 Feb | 340L | Tanjona Ramiadantsoa |
+19 Feb | 340L | Tanjona Ramiadantsoa | Evolution of body and range size in fluctuating environments
 26 Feb | 340Q | Rachel Hillmer | Pattern-triggered immunity in _Arabidopsis_
 05 Mar | 340L | Siddharth Iyengar and Amy Kendig | Nutrient effects on plant viruses
 12 Mar | 340Q | Eli Swanson | Hormone-trait evolution
 19 Mar | none | spring break |
-26 Mar |      | TBD |
+26 Mar |      | Jason Shapiro |
 02 Apr |      | TBD | 
 09 Apr |      | TBD | 
 16 Apr |      | Frank Shaw | Effect Size
