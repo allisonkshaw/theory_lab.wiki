@@ -25,8 +25,8 @@ Date   | Location | Presenter | Topic
 12 Mar | 340Q | Eli Swanson | Hormone-trait evolution
 19 Mar | none | spring break |
 26 Mar |      | TBD |
-02 Apr | 340L | TBD | 
-09 Apr | 340Q | TBD | 
+02 Apr |      | TBD | 
+09 Apr |      | TBD | 
 16 Apr |      | Frank Shaw | Effect Size
 23 Apr |      | TBD | 
 30 Apr |      | TBD | 
