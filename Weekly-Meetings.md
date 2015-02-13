@@ -5,7 +5,7 @@
 [To present your work, sign up on the spreadsheet here.](https://docs.google.com/a/umn.edu/spreadsheets/d/11_JGMZdEAvOiPSJXFRL7ziXp_SZOE1LhVGsm4a_NqWc/edit#gid=0)
 There is also a tab on that spreadsheet where you can introduce yourself to everyone.
 
-In addition to the official weekly meetings (below), we gather at noon on Thursdays in the alcove near 316 Ecology.
+In addition to the official weekly meetings (below), we gather at noon on Mondays in the alcove near 316 Ecology.
 Bring your lunch, and come join us to chat about work or whatever else.
 
 ## Weekly Meetings (Spring 2015)
