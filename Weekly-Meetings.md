@@ -29,7 +29,7 @@ Date   | Location | Presenter | Topic
 09 Apr |      | TBD | 
 16 Apr |      | Frank Shaw | Effect Size
 23 Apr |      | TBD | 
-30 Apr |      | TBD | 
+30 Apr |      | Clarence Lehman | Mathematical intractability in evolutionary models
 
 ### Information for presenters
 
