@@ -28,7 +28,7 @@ Date   | Location | Presenter | Topic
 02 Apr |      | TBD | 
 09 Apr |      | TBD | 
 16 Apr |      | Frank Shaw | Effect Size
-23 Apr |      | TBD | 
+23 Apr |      | Ford Denison | Delaying reproduction
 30 Apr |      | Clarence Lehman | Mathematical intractability in evolutionary models
 
 ### Information for presenters
