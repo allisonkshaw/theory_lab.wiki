@@ -25,8 +25,8 @@ Date   | Location | Presenter | Topic
 12 Mar | 340Q | Eli Swanson | Hormone-trait evolution
 19 Mar | none | spring break |
 26 Mar | 340L | Jason Shapiro |
-02 Apr | 340L | TBD | 
-09 Apr | 340Q | TBD | 
+02 Apr | 340L | no meeting | 
+09 Apr | 340Q | no meeting | 
 16 Apr | 340L | Frank Shaw | Effect Size
 23 Apr | 340Q | Ford Denison | Delaying reproduction
 30 Apr | 340L | Clarence Lehman | Mathematical intractability in evolutionary models
