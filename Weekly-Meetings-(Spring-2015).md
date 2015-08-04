@@ -8,7 +8,7 @@ There is also a tab on that spreadsheet where you can introduce yourself to ever
 In addition to the official weekly meetings (below), we gather at noon on Mondays in the alcove near 316 Ecology.
 Bring your lunch, and come join us to chat about work or whatever else.
 
-Starting again in Fall semester, we'll meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
+We mostly meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
 ## Weekly Meetings (Spring 2015)
 
