@@ -17,7 +17,7 @@ For the Fall semester, we'll meet Mondays 3-4pm, in either 340-L or 340-Q Ecolog
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
 14 Sep | 340Q     | Everyone  | Introductions, goals, wild ideas, etc.
-21 Sep |          |           |
+21 Sep |          | Adam Clark | Ecological tradeoffs in resource competition: How to handle multiple resources?
 28 Sep |          |           |
 05 Oct |          |           |
 12 Oct |          |           |
