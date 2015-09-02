@@ -22,11 +22,11 @@ Date   | Location | Presenter | Topic
 05 Oct |          |           |
 12 Oct |          |           |
 19 Oct |          |           |
-26 Oct |          |           |
+26 Oct |  340L    |           |
 02 Nov |          |           |
 09 Nov |          |           |
 16 Nov |          |           |
-23 Nov |          | none?     | Thanksgiving week
+23 Nov |          | none      | Thanksgiving week
 30 Nov |          | none?     | Thanksgiving recovery
 07 Dec |          |           |
 14 Dec |          |           |
