@@ -16,7 +16,7 @@ For the Fall semester, we'll meet Mondays 3-4pm, in either 340-L or 340-Q Ecolog
 
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
-14 Sep | 340Q     | Everyone  | Introductions, goals, wild ideas, etc.
+14 Sep | 340Q     | Everyone  | Introductions, goals, favorite models
 21 Sep | 340L     | Adam Clark | Ecological tradeoffs in resource competition: How to handle multiple resources?
 28 Sep | 340Q     | JJ Weis | Growth ratio and complementary sex determination
 05 Oct | 340L     | Alex Harkness | Ohta and Cockerham 1974 Deleterious alleles in partial selfing populations
