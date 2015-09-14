@@ -17,19 +17,19 @@ For the Fall semester, we'll meet Mondays 3-4pm, in either 340-L or 340-Q Ecolog
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
 14 Sep | 340Q     | Everyone  | Introductions, goals, wild ideas, etc.
-21 Sep |          | Adam Clark | Ecological tradeoffs in resource competition: How to handle multiple resources?
-28 Sep |          |           |
-05 Oct |          |           |
-12 Oct |          |           |
-19 Oct |          |           |
-26 Oct |  340L    |           |
-02 Nov |          |           |
-09 Nov |          |           |
-16 Nov |          |           |
-23 Nov |          | none      | Thanksgiving week
-30 Nov |          | none?     | Thanksgiving recovery
-07 Dec |          |           |
-14 Dec |          |           |
+21 Sep | 340L     | Adam Clark | Ecological tradeoffs in resource competition: How to handle multiple resources?
+28 Sep | 340Q     | JJ Weis | Growth ratio and complementary sex determination
+05 Oct | 340L     | Alex Harkness | Ohta and Cockerham 1974 Deleterious alleles in partial selfing populations
+12 Oct | 340Q     | Clarence Lehman | TBA
+19 Oct | 340L     | Tanjona Ramiadantsoa | TBA
+26 Oct | 340L     | Siddharth Iyengar | TBA
+02 Nov | 340Q     | Lauren Sullivan | Plant/herbivore interactions and plant invasion
+09 Nov | 340L     | Heath Blackmon | sex chromosome
+16 Nov | 340Q     | Liana Burghardt | mutualisms and selective environment
+23 Nov |          | none | Thanksgiving week
+30 Nov | 340L     | Joleen Khey | cooperation and competition
+07 Dec | 340Q     | Nika Galic | traits and individual-based models
+14 Dec | 340L     | Theory Desserts | Bring a theory- or biology-themed snack/dessert
 
 ### Information for presenters
 
