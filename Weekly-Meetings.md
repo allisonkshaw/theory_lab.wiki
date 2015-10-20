@@ -21,7 +21,7 @@ Date   | Location | Presenter | Topic
 05 Oct | 340L     | Alex Harkness | Simultaneous evolution of self-compatibility and selfing rate
 12 Oct | 340Q     | Clarence Lehman | How many ways can three species interact? Exactly forty!
 19 Oct | 340L     | Adam Herman | Modeling the evolution of alleles causing reinforcement in _Zea mays_
-26 Oct | 340L     | Siddharth Iyengar | TBA
+26 Oct | 340L     | Tanjona Ramiadantsoa | TBA
 02 Nov | 340Q     | Lauren Sullivan | Plant/herbivore interactions and plant invasion
 09 Nov | 340L     | Heath Blackmon | sex chromosome
 16 Nov | 340Q     | Liana Burghardt | mutualisms and selective environment
