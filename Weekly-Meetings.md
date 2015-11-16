@@ -23,8 +23,8 @@ Date   | Location | Presenter | Topic
 19 Oct | 340L     | Adam Herman | Modeling the evolution of alleles causing reinforcement in _Zea mays_
 26 Oct | 340L     | Tanjona Ramiadantsoa | Competition<sup>3</sup>
 02 Nov | 340Q     | Lauren Sullivan | Plant/herbivore interactions and plant invasion
-09 Nov | 340L     | Heath Blackmon | sex chromosome
-16 Nov | 340Q     | Liana Burghardt | mutualisms and selective environment
+09 Nov | 340L     | Heath Blackmon | Sex chromosomes and aneuploidy
+16 Nov | 340Q     | Liana Burghardt | Mutualisms and the selective environment
 23 Nov |          | none | Thanksgiving week
 30 Nov | 340L     | Joleen Khey | cooperation and competition
 07 Dec | 340Q     | Nika Galic | traits and individual-based models
