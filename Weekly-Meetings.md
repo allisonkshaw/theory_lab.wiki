@@ -27,7 +27,7 @@ Date   | Location | Presenter | Topic
 16 Nov | 340Q     | Liana Burghardt | Mutualisms and the selective environment
 23 Nov |          | none | Thanksgiving week
 30 Nov | 340L     | Joleen Khey | cooperation and competition
-07 Dec | 340Q     | Nika Galic | traits and individual-based models
+07 Dec | 340Q     | Kristy Crouse | Modeling primate socioecology
 14 Dec | 340L     | Theory Desserts | Bring a theory- or biology-themed snack/dessert
 
 ### Information for presenters
