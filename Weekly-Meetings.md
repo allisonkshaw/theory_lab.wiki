@@ -28,7 +28,7 @@ Date   | Location | Presenter | Topic
 23 Nov |          | none | Thanksgiving week
 30 Nov | 340L     | Joleen Khey | cooperation and competition
 07 Dec | 340Q     | Kristy Crouse | Modeling primate socioecology
-14 Dec | 340L     | Theory Desserts | Bring a theory- or biology-themed snack/dessert
+14 Dec | 340L     | [Theory Desserts](http://allisonkshaw.weebly.com/theory-desserts.html) | Bring a theory- or biology-themed snack/dessert
 
 ### Information for presenters
 
