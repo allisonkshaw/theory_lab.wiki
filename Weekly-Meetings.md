@@ -21,7 +21,7 @@ Date   | Location | Presenter | Topic
 22 Feb | 340L     |  TBD | 
 29 Feb | 340Q     |  Evelyn Strombom | Fisher cooperation 
  7 Mar | 340L     | TBD | 
-14 Mar | 340Q     | None | Spring break
+14 Mar |          | None | Spring break
 
 
 ### Information for presenters
