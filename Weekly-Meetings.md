@@ -15,20 +15,20 @@ We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
-28 Jan, 10am | 340Q     | Everyone  | Welcome week
- 8 Feb | 340L     |  Ford Denison (could share the slot) | Domestication vs taming
-15 Feb | 340Q     |  Katherine Muller | compatibility vs. cooperation in mutualisms 
-22 Feb | 340L     |  María Rebolleda-Gómez | Multicellularity and costs of dispersal
-29 Feb | 340Q     |  Evelyn Strombom | Fisher cooperation 
+28 Jan, 10am | 340Q | Everyone  | Welcome week
+ 8 Feb | 340L     | Emma Goldberg | Character displacement with mating systems
+15 Feb | 340Q     | Katherine Muller | compatibility vs. cooperation in mutualisms 
+22 Feb | 340L     | María Rebolleda-Gómez | Multicellularity and costs of dispersal
+29 Feb | 340Q     | TBD | 
  7 Mar | 340L     | TBD | 
 14 Mar |          | None | Spring break
-21 Mar |      | Mike Neubert | TBD
-28 Mar |      | Virginia Heinen | Conventional signalling
- 4 Apr |      | Tanjona Ramiadantsoa | TBD
-11 Apr |      | Jeremy Chacon | competition in a 2d environment
-18 Apr |      | Liana Burghardt | TBD
-25 Apr |      | TBD | 
- 2 May |      | Alex Harkness | Reversion to outcrossing
+21 Mar |          | Mike Neubert | TBD
+28 Mar |          | Virginia Heinen | Conventional signalling
+ 4 Apr |          | Tanjona Ramiadantsoa | TBD
+11 Apr |          | Jeremy Chacon | competition in a 2d environment
+18 Apr |          | Liana Burghardt | TBD
+25 Apr |          | TBD | 
+ 2 May |          | Alex Harkness | Reversion to outcrossing
 
 ### Information for presenters
 
