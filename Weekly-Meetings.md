@@ -21,7 +21,7 @@ Date   | Location | Presenter | Topic
 22 Feb | 340L     | María Rebolleda-Gómez | Multicellularity and costs of dispersal
 29 Feb | 340Q     | Ford Denison | TBD
  7 Mar | 340L     | Jeannine Cavender-Bares | TBD
-14 Mar |          | None | Spring break
+14 Mar |          | None | Spring break / Pi Day!
 21 Mar | 340Q     | Mike Neubert | TBD
 28 Mar | 340L     | Virginia Heinen | Conventional signalling
  4 Apr |          | TBD | TBD
