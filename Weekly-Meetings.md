@@ -22,8 +22,8 @@ Date   | Location | Presenter | Topic
 29 Feb | 340Q     | Ford Denison | TBD
  7 Mar | 340L     | Jeannine Cavender-Bares | TBD
 14 Mar |          | None | Spring break
-21 Mar |          | Mike Neubert | TBD
-28 Mar |          | Virginia Heinen | Conventional signalling
+21 Mar | 340Q     | Mike Neubert | TBD
+28 Mar | 340L     | Virginia Heinen | Conventional signalling
  4 Apr |          | TBD | TBD
 11 Apr |          | Jeremy Chacon | competition in a 2d environment
 18 Apr |          | Liana Burghardt | TBD
