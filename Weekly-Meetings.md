@@ -19,15 +19,15 @@ Date   | Location | Presenter | Topic
  8 Feb | 340L     | Emma Goldberg | Character displacement with mating systems
 15 Feb | 340Q     | Katherine Muller | compatibility vs. cooperation in mutualisms 
 22 Feb | 340L     | María Rebolleda-Gómez | Multicellularity and costs of dispersal
-29 Feb | 340Q     | TBD | 
- 7 Mar | 340L     | TBD | 
+29 Feb | 340Q     | Ford Denison | TBD
+ 7 Mar | 340L     | Jeannine Cavender-Bares | TBD
 14 Mar |          | None | Spring break
 21 Mar |          | Mike Neubert | TBD
 28 Mar |          | Virginia Heinen | Conventional signalling
- 4 Apr |          | Tanjona Ramiadantsoa | TBD
+ 4 Apr |          | TBD | TBD
 11 Apr |          | Jeremy Chacon | competition in a 2d environment
 18 Apr |          | Liana Burghardt | TBD
-25 Apr |          | TBD | 
+25 Apr |          | Nika Galic / Lauren Sullivan | TBD / Random Dragons
  2 May |          | Alex Harkness | Reversion to outcrossing
 
 ### Information for presenters
