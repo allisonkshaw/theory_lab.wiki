@@ -20,7 +20,7 @@ Date   | Location | Presenter | Topic
 15 Feb | 340Q     | Katherine Muller | compatibility vs. cooperation in mutualisms 
 22 Feb | 340L     | María Rebolleda-Gómez | Multicellularity and costs of dispersal
 29 Feb | 340Q     | Ford Denison | TBD
- 7 Mar | 340L     | Jeannine Cavender-Bares | TBD
+ 7 Mar | 340L     | Jeannine Cavender-Bares | Modeling when dormancy and nondormancy is favored
 14 Mar |          | None | Spring break / Pi Day!
 21 Mar | 340Q     | Mike Neubert | TBD
 28 Mar | 340L     | Virginia Heinen | Conventional signalling
