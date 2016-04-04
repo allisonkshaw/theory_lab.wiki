@@ -24,11 +24,11 @@ Date   | Location | Presenter | Topic
 14 Mar |          | None | Spring break / Pi Day!
 21 Mar | 340Q     | Mike Neubert | TBD
 28 Mar | 340L     | Virginia Heinen | Conventional signalling
- 4 Apr |          | TBD | TBD
-11 Apr |          | Jeremy Chacon | competition in a 2d environment
-18 Apr |          | Liana Burghardt | TBD
-25 Apr |          | Nika Galic / Lauren Sullivan | TBD / Random Dragons
- 2 May |          | Alex Harkness | Reversion to outcrossing
+ 4 Apr | 340Q     | Eric Lind | Temporal variance in host plant-associated fitness in an oligophagous skipper butterfly
+11 Apr | 340L     | Jeremy Chacon | competition in a 2d environment
+18 Apr | 340Q     | Liana Burghardt | TBD
+25 Apr | 340L     | Lauren Sullivan | Random Dragons
+ 2 May | 340Q     | Alex Harkness | Reversion to outcrossing
 
 ### Information for presenters
 
