@@ -26,7 +26,7 @@ Date   | Location | Presenter | Topic
 28 Mar | 340L     | Virginia Heinen | Conventional signalling
  4 Apr | 340Q     | Eric Lind | Temporal variance in host plant-associated fitness in an oligophagous skipper butterfly
 11 Apr | 340L     | Yaniv Brandvain | TBC
-18 Apr | 340Q     | Evelyn, Kate, Siddharth | TBD
+18 Apr | 340Q     | Evelyn, Kate, Siddharth | Scale of management and systems stability in a harvested metapopulation model
 25 Apr | 340L     | Lauren Sullivan | Random Dragons
  2 May | 340Q     | Alex Harkness | Reversion to outcrossing
 
