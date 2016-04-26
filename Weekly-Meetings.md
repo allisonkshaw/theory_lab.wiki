@@ -17,17 +17,17 @@ Date   | Location | Presenter | Topic
 -------|----------|-----------|------
 28 Jan, 10am | 340Q | Everyone  | Welcome week
  8 Feb | 340L     | Emma Goldberg | Character displacement with mating systems
-15 Feb | 340Q     | Katherine Muller | compatibility vs. cooperation in mutualisms 
+15 Feb | 340Q     | Katherine Muller | Compatibility vs. cooperation in mutualisms 
 22 Feb | 340L     | María Rebolleda-Gómez | Multicellularity and costs of dispersal
-29 Feb | 340Q     | Ford Denison | TBD
+29 Feb | 340Q     | Ford Denison | Adaptive plasticity; taming vs. domestication
  7 Mar | 340L     | Jeannine Cavender-Bares | Modeling when dormancy and nondormancy is favored
 14 Mar |          | None | Spring break / Pi Day!
-21 Mar | 340Q     | Mike Neubert | TBD
+21 Mar | 340Q     | Mike Neubert | Invasion dynamics
 28 Mar | 340L     | Virginia Heinen | Conventional signalling
  4 Apr | 340Q     | Eric Lind | Temporal variance in host plant-associated fitness in an oligophagous skipper butterfly
-11 Apr | 340L     | Yaniv Brandvain | TBC
+11 Apr | 340L     | Yaniv Brandvain | Mating system and introgression
 18 Apr | 340Q     | Evelyn, Kate, Siddharth | Scale of management and systems stability in a harvested metapopulation model
-25 Apr | 340L     | Lauren Sullivan | Random Dragons
+25 Apr | 340L     | Lauren Sullivan | Random dragons
  2 May | 340Q     | Alex Harkness | Reversion to outcrossing
 
 ### Information for presenters
