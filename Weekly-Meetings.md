@@ -27,8 +27,8 @@ Date   | Location | Presenter | Topic
  4 Apr | 340Q     | Eric Lind | Temporal variance in host plant-associated fitness in an oligophagous skipper butterfly
 11 Apr | 340L     | Yaniv Brandvain | Mating system and introgression
 18 Apr | 340Q     | Evelyn, Kate, Siddharth | Scale of management and systems stability in a harvested metapopulation model
-25 Apr | 340L     | Lauren Sullivan | Random dragons
- 2 May | 340Q     | Alex Harkness | Reversion to outcrossing
+25 Apr | 340Q     | Lauren Sullivan | Random dragons
+ 2 May | 340L     | Alex Harkness | Reversion to outcrossing
 
 ### Information for presenters
 
