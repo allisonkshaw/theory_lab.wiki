@@ -5,9 +5,10 @@
 [To present your work, sign up on the spreadsheet here.](https://docs.google.com/a/umn.edu/spreadsheets/d/11_JGMZdEAvOiPSJXFRL7ziXp_SZOE1LhVGsm4a_NqWc/edit#gid=0)
 There is also a tab on that spreadsheet where you can introduce yourself to everyone.
 
-In addition to the official weekly meetings (below), we gather at noon on Wednesdays for theory lunch.  When the weather is nice, this is playing Kubb outside the Ecology building.  When winter sets in, we're in the alcove near 316 Ecology.  Bring your lunch, and come join us to chat about work or whatever else.
+Students, please consider registering for EEB 8990, section 3 (Theory Under  Construction: Building and Critiquing Biological Models).
+Participation is all that is required for class credit.
 
-## Weekly Meetings (Spring 2016)
+## Weekly Meetings (Fall 2016)
 
 We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
@@ -15,20 +16,20 @@ We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
-28 Jan, 10am | 340Q | Everyone  | Welcome week
- 8 Feb | 340L     | Emma Goldberg | Character displacement with mating systems
-15 Feb | 340Q     | Katherine Muller | Compatibility vs. cooperation in mutualisms 
-22 Feb | 340L     | María Rebolleda-Gómez | Multicellularity and costs of dispersal
-29 Feb | 340Q     | Ford Denison | Adaptive plasticity; taming vs. domestication
- 7 Mar | 340L     | Jeannine Cavender-Bares | Modeling when dormancy and nondormancy is favored
-14 Mar |          | None | Spring break / Pi Day!
-21 Mar | 340Q     | Mike Neubert | Invasion dynamics
-28 Mar | 340L     | Virginia Heinen | Conventional signalling
- 4 Apr | 340Q     | Eric Lind | Temporal variance in host plant-associated fitness in an oligophagous skipper butterfly
-11 Apr | 340L     | Yaniv Brandvain | Mating system and introgression
-18 Apr | 340Q     | Evelyn, Kate, Siddharth | Scale of management and systems stability in a harvested metapopulation model
-25 Apr | 340Q     | Lauren Sullivan | Random dragons
- 2 May | 340L     | Alex Harkness | Reversion to outcrossing
+12 Sep | 340L     | Visitor?  | hold for possible seminar
+19 Sep | 340L     | Everyone  | introductions, goals, ideas
+26 Sep | 340L     |           |
+ 3 Oct | 340L     |           |
+10 Oct | 340L     |           |
+17 Oct | 340L     | Jeremy Chacon | spatial competition
+24 Oct | 340Q     |           |
+31 Oct | 340Q     |           |
+ 7 Nov | 340Q     |           |
+14 Nov | 340Q     | Lindsay Leverett | bet hedging with facilitation and competition
+21 Nov |          | None | Thanksgiving break
+28 Nov | 340Q     |           |
+ 5 Dec | 340Q     |           |
+12 Dec | 340Q     | Everyone  | theory desserts
 
 ### Information for presenters
 
