@@ -16,20 +16,20 @@ We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
-12 Sep | 340L     | Visitor?  | hold for possible seminar
-19 Sep | 340L     | Everyone  | introductions, goals, ideas
-26 Sep | 340L     |           |
- 3 Oct | 340L     |           |
+12 Sep |          | Visitor?  | hold for possible seminar
+19 Sep | 340Q     | Everyone  | introductions, goals, ideas
+26 Sep | 340L     | Tanjona Ramiadantsoa | population dynamics with a truncated dispersal kernel
+ 3 Oct | 340Q     |           |
 10 Oct | 340L     |           |
-17 Oct | 340L     | Jeremy Chacon | spatial competition
-24 Oct | 340Q     |           |
+17 Oct | 340Q     | Jeremy Chacon | spatial competition
+24 Oct | 340L     |           |
 31 Oct | 340Q     |           |
- 7 Nov | 340Q     |           |
+ 7 Nov | 340L     |           |
 14 Nov | 340Q     | Lindsay Leverett | bet hedging with facilitation and competition
 21 Nov |          | None | Thanksgiving break
-28 Nov | 340Q     |           |
+28 Nov | 340L     |           |
  5 Dec | 340Q     |           |
-12 Dec | 340Q     | Everyone  | theory desserts
+12 Dec | 340L     | Everyone  | theory desserts
 
 ### Information for presenters
 
