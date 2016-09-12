@@ -23,7 +23,7 @@ Date   | Location | Presenter | Topic
 10 Oct | 340L     |           |
 17 Oct | 340Q     | Jeremy Chacon | spatial competition
 24 Oct | 340L     |           |
-31 Oct | 340Q     |           |
+31 Oct | 340Q     | Mayank Kohli | food-webs and ecosystem functions
  7 Nov | 340L     |           |
 14 Nov | 340Q     | Lindsay Leverett | bet hedging with facilitation and competition
 21 Nov |          | None | Thanksgiving break
