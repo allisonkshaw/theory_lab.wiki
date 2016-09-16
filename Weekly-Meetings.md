@@ -19,16 +19,16 @@ Date   | Location | Presenter | Topic
 12 Sep |          | Visitor?  | hold for possible seminar
 19 Sep | 340Q     | Everyone  | introductions, goals, ideas
 26 Sep | 340L     | Tanjona Ramiadantsoa | population dynamics with a truncated dispersal kernel
- 3 Oct | 340Q     |           |
+ 3 Oct | 340Q     |  Kate Meyer | Flow-kick models of disturbance in ecosystems   
 10 Oct | 340L     |           |
 17 Oct | 340Q     | Jeremy Chacon | spatial competition
 24 Oct | 340L     |           |
 31 Oct | 340Q     | Mayank Kohli | food-webs and ecosystem functions
- 7 Nov | 340L     |           |
+ 7 Nov | 340L     | Amy Kendig	| host-pathogen resource use
 14 Nov | 340Q     | Lindsay Leverett | bet hedging with facilitation and competition
 21 Nov |          | None | Thanksgiving break
-28 Nov | 340L     |           |
- 5 Dec | 340Q     |           |
+28 Nov | 340L     | Maria Rebolleda (Will Driscoll?) | TBD- probably ecological drivers of multicellularity
+ 5 Dec | 340Q     | Alison Wardlaw | TBD
 12 Dec | 340L     | Everyone  | theory desserts
 
 ### Information for presenters
