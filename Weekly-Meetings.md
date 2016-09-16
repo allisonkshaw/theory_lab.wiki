@@ -18,7 +18,7 @@ Date   | Location | Presenter | Topic
 -------|----------|-----------|------
 12 Sep |          | Visitor?  | hold for possible seminar
 19 Sep | 340Q     | Everyone  | introductions, goals, ideas
-26 Sep | 340L     | Tanjona Ramiadantsoa | population dynamics with a truncated dispersal kernel
+26 Sep | 340L     | Tanjona Ramiadantsoa | Extinction of orphaned plants
  3 Oct | 340Q     |  Kate Meyer | Flow-kick models of disturbance in ecosystems   
 10 Oct | 340L     |           |
 17 Oct | 340Q     | Jeremy Chacon | spatial competition
