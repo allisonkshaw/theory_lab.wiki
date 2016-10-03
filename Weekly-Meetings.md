@@ -20,7 +20,7 @@ Date   | Location | Presenter | Topic
 19 Sep | 340Q     | Everyone  | introductions, goals, ideas
 26 Sep | 340L     | Tanjona Ramiadantsoa | Extinction of orphaned plants
  3 Oct | 340Q     |  Kate Meyer | Flow-kick models of disturbance in ecosystems   
-10 Oct | 340L     |           |
+10 Oct | 340L     |  Frank Shaw | Shocking Performance Curves
 17 Oct | 340Q     | Jeremy Chacon | spatial competition
 24 Oct | 340L     |           |
 31 Oct | 340Q     | Mayank Kohli | food-webs and ecosystem functions
