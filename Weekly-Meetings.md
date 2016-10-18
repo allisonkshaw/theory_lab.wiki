@@ -16,13 +16,13 @@ We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
-12 Sep |          | Visitor?  | hold for possible seminar
+12 Sep |          | Visitor   | seminar instead
 19 Sep | 340Q     | Everyone  | introductions, goals, ideas
 26 Sep | 340L     | Tanjona Ramiadantsoa | Extinction of orphaned plants
- 3 Oct | 340Q     |  Kate Meyer | Flow-kick models of disturbance in ecosystems   
-10 Oct | 340L     |  Frank Shaw | Shocking Performance Curves
-17 Oct | 340Q     | Jeremy Chacon | spatial competition
-24 Oct | 340L     |           |
+ 3 Oct | 340Q     | Kate Meyer | Flow-kick models of disturbance in ecosystems   
+10 Oct | 340L     | Frank Shaw | Shocking performance curves
+17 Oct | 340Q     | Jeremy Chacon | Spatial competition
+24 Oct | 340L     | Alice Nadeau | Climate model for carbon cycle
 31 Oct | 340Q     | Mayank Kohli | food-webs and ecosystem functions
  7 Nov | 340L     | Amy Kendig	| host-pathogen resource use
 14 Nov | 340Q     | Lindsay Leverett | bet hedging with facilitation and competition
