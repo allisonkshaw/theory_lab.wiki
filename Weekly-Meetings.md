@@ -27,7 +27,7 @@ Date   | Location | Presenter | Topic
  7 Nov | 340L     | Amy Kendig	| host-pathogen resource use
 14 Nov | 340Q     | Lindsay Leverett | bet hedging with facilitation and competition
 21 Nov |          | None | Thanksgiving break
-28 Nov | 340L     | Maria Rebolleda (Will Driscoll?) | TBD- probably ecological drivers of multicellularity
+28 Nov |          | None | Canceled
  5 Dec | 340Q     | Alison Wardlaw | TBD
 12 Dec | 340L     | Everyone  | theory desserts
 
