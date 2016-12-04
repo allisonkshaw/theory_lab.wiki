@@ -19,7 +19,7 @@ Date   | Location | Presenter | Topic
 12 Sep |          | Visitor   | seminar instead
 19 Sep | 340Q     | Everyone  | introductions, goals, ideas
 26 Sep | 340L     | Tanjona Ramiadantsoa | Extinction of orphaned plants
- 3 Oct | 340Q     | Kate Meyer | Flow-kick models of disturbance in ecosystems   
+ 3 Oct | 340Q     | Kate Meyer | Flow-kick models of disturbance in ecosystems
 10 Oct | 340L     | Frank Shaw | Shocking performance curves
 17 Oct | 340Q     | Jeremy Chacon | Spatial competition
 24 Oct | 340L     | Alice Nadeau | Climate model for carbon cycle
@@ -27,9 +27,9 @@ Date   | Location | Presenter | Topic
  7 Nov | 340L     | Amy Kendig	| host-pathogen resource use
 14 Nov | 340Q     | Lindsay Leverett | bet hedging with facilitation and competition
 21 Nov |          | None | Thanksgiving break
-28 Nov |          | None | Canceled
- 5 Dec | 340Q     | Alison Wardlaw | TBD
-12 Dec | 340L     | Everyone  | theory desserts
+28 Nov |          | None | Cancelled
+ 5 Dec | 340L     | Alison Wardlaw | Sexual conflict and reinforcement
+12 Dec | 340Q     | Everyone  | theory desserts
 
 ### Information for presenters
 
