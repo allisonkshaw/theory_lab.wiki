@@ -28,7 +28,7 @@ Date   | Location | Presenter | Topic
 14 Nov | 340Q     | Lindsay Leverett | bet hedging with facilitation and competition
 21 Nov |          | None | Thanksgiving break
 28 Nov |          | None | Cancelled
- 5 Dec | 340L     | Alison Wardlaw | Sexual conflict and reinforcement
+ 5 Dec | 340Q     | Alison Wardlaw | Sexual conflict and reinforcement
 12 Dec | 340Q     | Everyone  | theory desserts
 
 ### Information for presenters
