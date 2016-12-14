@@ -1,3 +1,4 @@
 Products from past Theory Group presentations:
-* Shaw AK, Binning S (2016) "Migratory recovery from infection as a selective pressure for the evolution of migration." American Naturalist 187(4): 491-501. [DOI: 10.1086/685386 ](http://link.springer.com/article/10.1007%2Fs10682-016-9860-5)
-* Yoder JB and P Tiffin. Sanctions, partner recognition, and variation in mutualistic symbiosis. bioRxiv, [DOI: 10.1101/049593](http://biorxiv.org/content/early/2016/08/20/049593)
+* Yoder JB and P Tiffin. Sanctions, partner recognition, and variation in mutualistic symbiosis. bioRxiv, [doi:10.1101/049593](http://biorxiv.org/content/early/2016/08/20/049593)
+* Shaw AK, Binning S (2016) "Migratory recovery from infection as a selective pressure for the evolution of migration." American Naturalist 187(4): 491-501. [doi:10.1086/685386 ](http://link.springer.com/article/10.1007%2Fs10682-016-9860-5)
+* Hillmer RA (2015) Systems Biology for Biologists. PLoS Pathogens 11(5): e1004786. [doi:10.1371/journal.ppat.1004786](http://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1004786)
