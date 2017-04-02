@@ -8,7 +8,7 @@ There is also a tab on that spreadsheet where you can introduce yourself to ever
 Students, please consider registering for EEB 8990, section 3 (Theory Under  Construction: Building and Critiquing Biological Models).
 Participation is all that is required for class credit.
 
-## Weekly Meetings (Fall 2016)
+## Weekly Meetings (Spring 2017)
 
 We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
@@ -16,20 +16,17 @@ We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
-12 Sep |          | Visitor   | seminar instead
-19 Sep | 340Q     | Everyone  | introductions, goals, ideas
-26 Sep | 340L     | Tanjona Ramiadantsoa | Extinction of orphaned plants
- 3 Oct | 340Q     | Kate Meyer | Flow-kick models of disturbance in ecosystems
-10 Oct | 340L     | Frank Shaw | Shocking performance curves
-17 Oct | 340Q     | Jeremy Chacon | Spatial competition
-24 Oct | 340L     | Alice Nadeau | Climate model for carbon cycle
-31 Oct | 340Q     | Mayank Kohli | food-webs and ecosystem functions
- 7 Nov | 340L     | Amy Kendig	| host-pathogen resource use
-14 Nov | 340Q     | Lindsay Leverett | bet hedging with facilitation and competition
-21 Nov |          | None | Thanksgiving break
-28 Nov |          | None | Cancelled
- 5 Dec | 340Q     | Alison Wardlaw | Sexual conflict and reinforcement
-12 Dec | 340Q     | Everyone  | theory desserts
+26 Jan | 340L     | Everyone  | Welcome Week (prospective students) 
+ 6 Feb | 340L     | Everyone  | Good theory by example (favorite papers)
+20 Feb | 340L     | Alex Harkness | Evolutionary rescue by gene conversion
+ 6 Mar | 340L     | Pamela Rueda-Cediel | Life history matrics
+20 Mar | 340L     | Mike Travisano | Dispersal evolution
+27 Mar | 340L     | Kate Meyer | Nigrogen addition/cessation, multiple attractors
+ 3 Apr | 340L     | Ethan Butler | Trait distributions and carbon fluxes
+10 Apr | 340L     | Evelyn Strombom | 
+17 Apr | 340L     | Meilin Huang | 
+24 Apr | 340L     | | 
+ 1 May |          | Alison Wardlaw | special presentation
 
 ### Information for presenters
 
@@ -38,5 +35,3 @@ These are NOT meant to be polished presentations, but rather updates on work in 
 Before you present, please think through what kind of feedback you would find most helpful and how you could steer the audience in that direction.  A good general strategy for conveying your vision is: (1) brief background on your question and its context, (2) a description of your model's components, drawn as a picture, and then (3) the model equations, written out on the blackboard as you explain them.
 
 Blackboard use is preferable, but a projector is available if absolutely necessary.
-
-Cookies are welcome!
