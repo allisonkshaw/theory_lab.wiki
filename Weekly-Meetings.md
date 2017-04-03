@@ -16,16 +16,16 @@ We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
-26 Jan | 340L     | Everyone  | Welcome Week (prospective students) 
- 6 Feb | 340L     | Everyone  | Good theory by example (favorite papers)
-20 Feb | 340L     | Alex Harkness | Evolutionary rescue by gene conversion
- 6 Mar | 340L     | Pamela Rueda-Cediel | Life history matrics
-20 Mar | 340L     | Mike Travisano | Dispersal evolution
-27 Mar | 340L     | Kate Meyer | Nigrogen addition/cessation, multiple attractors
- 3 Apr | 340L     | Ethan Butler | Trait distributions and carbon fluxes
-10 Apr | 340L     | Evelyn Strombom | 
-17 Apr | 340L     | Meilin Huang | 
-24 Apr | 340L     | | 
+26 Jan | 340-L    | Everyone  | Welcome Week (prospective students) 
+ 6 Feb | 340-L    | Everyone  | Good theory by example (favorite papers)
+20 Feb | 340-L    | Alex Harkness | Evolutionary rescue by gene conversion
+ 6 Mar | 340-L    | Pamela Rueda-Cediel | Life history matrics
+20 Mar | 340-L    | Mike Travisano | Dispersal evolution
+27 Mar | 340-L    | Kate Meyer | Nigrogen addition/cessation, multiple attractors
+ 3 Apr | 340-L    | Ethan Butler | Trait distributions and carbon fluxes
+10 Apr |          | | 
+17 Apr | 340-L    | Meilin Huang | 
+24 Apr |          | | 
  1 May |          | Alison Wardlaw | special presentation
 
 ### Information for presenters
