@@ -23,7 +23,6 @@ Date   | Location | Presenter | Topic
 20 Mar | 340-L    | Mike Travisano | Dispersal evolution
 27 Mar | 340-L    | Kate Meyer | Nitrogen addition/cessation, multiple attractors
  3 Apr | 340-L    | Ethan Butler | Trait distributions and carbon fluxes
-10 Apr |          | | 
 17 Apr | 340-L    | Meilin Huang | Autocatalytic reactions & species abundance distributions
 24 Apr | 340-L    | Jeremy Chacon | Niche overlap influencing use of toxins
  1 May |          | Alison Wardlaw | special presentation
