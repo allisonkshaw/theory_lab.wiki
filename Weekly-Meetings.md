@@ -8,7 +8,7 @@ There is also a tab on that spreadsheet where you can introduce yourself to ever
 Students, please consider registering for EEB 8990, section 3 (Theory Under  Construction: Building and Critiquing Biological Models).
 Participation is all that is required for class credit.
 
-## Weekly Meetings (Spring 2017)
+## Weekly Meetings (Fall 2017)
 
 We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
@@ -16,16 +16,21 @@ We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
-26 Jan | 340-L    | Everyone  | Welcome Week (prospective students) 
- 6 Feb | 340-L    | Everyone  | Good theory by example (favorite papers)
-20 Feb | 340-L    | Alex Harkness | Evolutionary rescue by gene conversion
- 6 Mar | 340-L    | Pamela Rueda-Cediel | Life history matrics
-20 Mar | 340-L    | Mike Travisano | Dispersal evolution
-27 Mar | 340-L    | Kate Meyer | Nitrogen addition/cessation, multiple attractors
- 3 Apr | 340-L    | Ethan Butler | Trait distributions and carbon fluxes
-17 Apr | 340-L    | Meilin Huang | Autocatalytic reactions & species abundance distributions
-24 Apr | 340-L    | Jeremy Chacon | Niche overlap influencing use of toxins
- 1 May |          | Alison Wardlaw | special presentation
+11 Sep | 340Q     | Everyone  | introductions, goals, ideas
+18 Sep | 340Q     | | 
+25 Sep | 340Q     | | 
+ 2 Oct | 340Q     | | 
+ 9 Oct | 340Q     | | 
+16 Oct | 340Q     | | 
+23 Oct | 340Q     | | 
+30 Oct | 340Q     | | 
+ 6 Nov | 340Q     | | 
+13 Nov | 340Q     | | 
+20 Nov |          | None | Thanksgiving break
+27 Nov | 340Q     | | 
+ 4 Dec | 340Q     | | 
+11 Dec | 340Q     | Everyone  | theory desserts
+
 
 ### Information for presenters
 
