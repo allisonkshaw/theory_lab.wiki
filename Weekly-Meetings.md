@@ -17,15 +17,15 @@ We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
 11 Sep | 340Q     | Everyone  | introductions, goals, ideas
-18 Sep | 340Q     | | 
+18 Sep | 340Q     | Lauren Sullivan | resource driven dispersal and community composition
 25 Sep | 340Q     | | 
- 2 Oct | 340Q     | | 
- 9 Oct | 340Q     | | 
-16 Oct | 340Q     | | 
-23 Oct | 340Q     | | 
+ 2 Oct | 340Q     | Topher Weiss-Lehman | eco-evolutionary dynamics of climate driven range shifts
+ 9 Oct | 340Q     | Anna Nagel | adaptive hybridization 
+16 Oct | 340Q     | Chiara Accolla | An ecotoxicological model for trouts
+23 Oct | 340Q     | Jake Ferguson | The functional response of social predators
 30 Oct | 340Q     | | 
  6 Nov | 340Q     | | 
-13 Nov | 340Q     | | 
+13 Nov | 340Q     | Lauren Shoemaker | vector behavior alters disease spread
 20 Nov |          | None | Thanksgiving break
 27 Nov | 340Q     | | 
  4 Dec | 340Q     | | 
