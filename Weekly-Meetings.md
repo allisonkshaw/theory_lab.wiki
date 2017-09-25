@@ -23,7 +23,7 @@ Date   | Location | Presenter | Topic
  9 Oct | 340Q     | Anna Nagel | adaptive hybridization 
 16 Oct | 340Q     | Chiara Accolla | An ecotoxicological model for trouts
 23 Oct | 340Q     | Jake Ferguson | The functional response of social predators
-30 Oct | 340Q     | TBD | 
+30 Oct | 340Q     | Lex Flagel | TBD 
  6 Nov | 340Q     | Sarah Hammarlund & Jeremy Chacon | cooperation and competition in simple bacterial communities
 13 Nov | 340Q     | Lauren Shoemaker | vector behavior alters disease spread
 20 Nov |          | None | Thanksgiving break
