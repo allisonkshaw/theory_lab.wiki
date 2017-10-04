@@ -23,11 +23,11 @@ Date   | Location | Presenter | Topic
  9 Oct | 340Q     | Anna Nagel | adaptive hybridization 
 16 Oct | 340Q     | Chiara Accolla | An ecotoxicological model for trouts
 23 Oct | 340Q     | Jake Ferguson | The functional response of social predators
-30 Oct | 340Q     | Lex Flagel | population genetic inference using deep learning
+30 Oct | 340Q     | Alice Nadeau | TBD
  6 Nov | 340Q     | Sarah Hammarlund & Jeremy Chacon | cooperation and competition in simple bacterial communities
 13 Nov | 340Q     | Lauren Shoemaker | vector behavior alters disease spread
 20 Nov |          | None | Thanksgiving break
-27 Nov | 340Q     | Alice Nadeau | 
+27 Nov | 340Q     | Lex Flagel | population genetic inference using deep learning
  4 Dec | 340Q     | Matthew Michalska-Smith | TBD 
 11 Dec | 340Q     | Everyone  | theory desserts
 
