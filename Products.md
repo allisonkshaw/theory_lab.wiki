@@ -1,4 +1,5 @@
 Products from past Theory Group presentations:
-* Yoder JB and P Tiffin. Sanctions, partner recognition, and variation in mutualistic symbiosis. bioRxiv, [doi:10.1101/049593](http://biorxiv.org/content/early/2016/08/20/049593)
-* Shaw AK, Binning S (2016) "Migratory recovery from infection as a selective pressure for the evolution of migration." American Naturalist 187(4): 491-501. [doi:10.1086/685386 ](http://link.springer.com/article/10.1007%2Fs10682-016-9860-5)
+* Blackmon HB and Brandvain Y. (2017) Long-Term Fragility of Y Chromosomes Is Dominated by Short-Term Resolution of Sexual Antagonism. Genetics. [doi:10.1534/genetics.117.300382](https://doi.org/10.1534/genetics.117.300382)
+* Yoder JB and P Tiffin. (2017) Sanctions, partner recognition, and variation in mutualism. The American Naturalist 190(4): 491-505. [doi:10.1086/693472](https://doi.org/10.1086/693472)
+* Shaw AK, Binning S (2016) "Migratory recovery from infection as a selective pressure for the evolution of migration." The American Naturalist 187(4): 491-501. [doi:10.1086/685386 ](http://link.springer.com/article/10.1007%2Fs10682-016-9860-5)
 * Hillmer RA (2015) Systems Biology for Biologists. PLoS Pathogens 11(5): e1004786. [doi:10.1371/journal.ppat.1004786](http://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1004786)
