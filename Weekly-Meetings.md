@@ -8,7 +8,7 @@ There is also a tab on that spreadsheet where you can introduce yourself to ever
 Students, please consider registering for EEB 8990, section 3 (Theory Under  Construction: Building and Critiquing Biological Models).
 Participation is all that is required for class credit.
 
-## Weekly Meetings (Fall 2017)
+## Weekly Meetings (Spring 2018)
 
 We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
@@ -16,20 +16,20 @@ We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
-11 Sep | 340Q     | Everyone  | introductions, goals, ideas
-18 Sep | 340Q     | Lauren Sullivan | resource driven dispersal and community composition
-25 Sep | 340Q     | Rosana Zenil-Ferguson | Can we measure diploidization? Problematic Stochastic Mapping
- 2 Oct | 340Q     | Topher Weiss-Lehman | eco-evolutionary dynamics of climate driven range shifts
- 9 Oct | 340Q     | Anna Nagel | adaptive hybridization 
-16 Oct | 340Q     | Chiara Accolla | An ecotoxicological model for trouts
-23 Oct | 340Q     | Jake Ferguson | The functional response of social predators
-30 Oct | 340Q     | Alice Nadeau | TBD
- 6 Nov | 340Q     | Sarah Hammarlund & Jeremy Chacon | cooperation and competition in simple bacterial communities
-13 Nov | 340Q     | Lauren Shoemaker | vector behavior alters disease spread
-20 Nov |          | None | Thanksgiving break
-27 Nov | 340Q     | Lex Flagel | population genetic inference using deep learning
- 4 Dec | 340Q     | Matthew Michalska-Smith | TBD 
-11 Dec | 340Q     | Everyone  | theory desserts
+26 Jan | 340-L    | Everyone  | Welcome Week (prospective students) 
+ 5 Feb | 340-    | Alex Strauss  | hierarchical disease model: combining within and among host dynamics
+12 Feb | 340-    | TBA | 
+19 Feb | 340-    | TBA | 
+26 Feb | 340-    | Lauren Shoemaker | disease + preference model
+ 5 Mar | 340-    | Will Driscoll | Phenotypic switches and life history evol in multicellular yeast 
+19 Mar | 340-    | Jordan Koch | TBD
+26 Mar | 340-    | Will Freyman | the state-dependent birth-death-hybridization process
+ 2 Apr | 340-    | Topher Weiss-Lehman | Intra-annual variability in a plant-pollinator interaction network
+ 9 Apr | 340-    | John Benning | multi-trait model of geographic range limits
+16 Apr | 340-    | Akira Terui | Metapopulation stability in branching river networks
+23 Apr | 340-    | TBA | 
+30 Apr | 340-    | Lauren Sullivan | TBD
+
 
 
 ### Information for presenters
