@@ -18,11 +18,9 @@ Date   | Location | Presenter | Topic
 -------|----------|-----------|------
 26 Jan | 340-L    | Everyone  | Welcome Week (prospective students) 
  5 Feb | 340-    | Alex Strauss  | hierarchical disease model: combining within and among host dynamics
-12 Feb | 340-    | TBA | 
-19 Feb | 340-    | TBA | 
 26 Feb | 340-    | Lauren Shoemaker | disease + preference model
  5 Mar | 340-    | Will Driscoll | Phenotypic switches and life history evol in multicellular yeast 
-19 Mar | 340-    | Jordan Koch | TBD
+19 Mar | 340-    | TBA | 
 26 Mar | 340-    | Will Freyman | the state-dependent birth-death-hybridization process
  2 Apr | 340-    | Topher Weiss-Lehman | Intra-annual variability in a plant-pollinator interaction network
  9 Apr | 340-    | John Benning | multi-trait model of geographic range limits
