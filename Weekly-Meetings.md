@@ -17,16 +17,15 @@ We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 Date   | Location | Presenter | Topic
 -------|----------|-----------|------
 26 Jan | 340-L    | Everyone  | Welcome Week (prospective students) 
- 5 Feb | 340-    | Alex Strauss  | hierarchical disease model: combining within and among host dynamics
-26 Feb | 340-    | Lauren Shoemaker | disease + preference model
- 5 Mar | 340-    | Will Driscoll | Phenotypic switches and life history evol in multicellular yeast 
-19 Mar | 340-    | TBA | 
-26 Mar | 340-    | Will Freyman | the state-dependent birth-death-hybridization process
- 2 Apr | 340-    | Topher Weiss-Lehman | Intra-annual variability in a plant-pollinator interaction network
- 9 Apr | 340-    | John Benning | multi-trait model of geographic range limits
-16 Apr | 340-    | Akira Terui | Metapopulation stability in branching river networks
-23 Apr | 340-    | TBA | 
-30 Apr | 340-    | Lauren Sullivan | TBD
+ 5 Feb | 340-L    | Alex Strauss  | hierarchical disease model: combining within and among host dynamics
+26 Feb | 340-Q    | Lauren Shoemaker | disease + preference model
+19 Mar | 340-Q    | TBA | 
+26 Mar | 340-L    | Will Freyman | the state-dependent birth-death-hybridization process
+ 2 Apr | 340-Q    | Topher Weiss-Lehman | Intra-annual variability in a plant-pollinator interaction network
+ 9 Apr | 340-L    | John Benning | multi-trait model of geographic range limits
+16 Apr | 340-Q    | Akira Terui | Metapopulation stability in branching river networks
+23 Apr | 340-L    | Will Driscoll | Phenotypic switches and life history evol in multicellular yeast 
+30 Apr | 340-Q    | Lauren Sullivan | TBD
 
 
 
