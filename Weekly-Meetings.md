@@ -22,7 +22,7 @@ Date   | Location | Presenter | Topic
 19 Mar | 340-Q    | Lauren Sullivan | connectivity models
 26 Mar | 340-L    | Will Freyman | the state-dependent birth-death-hybridization process
  2 Apr | 340-Q    | Topher Weiss-Lehman | Intra-annual variability in a plant-pollinator interaction network
- 9 Apr | 340-L    | John Benning | multi-trait model of geographic range limits
+ 9 Apr | 340-L    | Emma Goldberg | memory in trait macroevolution
 16 Apr | 340-Q    | Akira Terui | Metapopulation stability in branching river networks
 23 Apr | 340-L    | Will Driscoll | Phenotypic switches and life history evol in multicellular yeast 
 30 Apr | 340-Q    | Rosana Zenil-Ferguson | TBD
