@@ -1,5 +1,5 @@
 Products from past Theory Group presentations:
-Nelson PG, May G (2017) "Coevolution between Mutualists and Parasites in Symbiotic Communities May Lead to the Evolution of Lower Virulence" The American Naturalist 190(6): 803-817.  [10.1086/694334](https://doi.org/10.1086/694334)
+* Nelson PG, May G (2017) "Coevolution between Mutualists and Parasites in Symbiotic Communities May Lead to the Evolution of Lower Virulence" The American Naturalist 190(6): 803-817.  [10.1086/694334](https://doi.org/10.1086/694334)
 * Blackmon HB and Brandvain Y. (2017) Long-Term Fragility of Y Chromosomes Is Dominated by Short-Term Resolution of Sexual Antagonism. Genetics. [doi:10.1534/genetics.117.300382](https://doi.org/10.1534/genetics.117.300382)
 * Yoder JB and P Tiffin. (2017) Sanctions, partner recognition, and variation in mutualism. The American Naturalist 190(4): 491-505. [doi:10.1086/693472](https://doi.org/10.1086/693472)
 * Shaw AK, Binning S (2016) "Migratory recovery from infection as a selective pressure for the evolution of migration." The American Naturalist 187(4): 491-501. [doi:10.1086/685386 ](http://link.springer.com/article/10.1007%2Fs10682-016-9860-5)
