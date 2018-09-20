@@ -10,28 +10,26 @@ Participation is all that is required for class credit.
 
 ## Weekly Meetings (Fall 2018)
 
-We meet Mondays 3-4pm, location TBD.
+We meet Mondays 3-4pm in 505 Ecology.
 
 ### Schedule at a glance
 
-Date   | Location | Presenter | Topic
--------|----------|-----------|------
-10 Sep |     |   | 
-17 Sep |     |   | 
-24 Sep |     |   | 
- 1 Oct |     |   | 
- 8 Oct |     |   | 
-15 Oct |     |   | 
-22 Oct |     |   | 
-29 Oct |     |   | 
- 5 Nov |     |   | 
-12 Nov |     |   | 
-19 Nov |     |   | 
-26 Nov |     |   | 
- 3 Dec |     |   | 
-10 Dec |     |   | 
-
-
+Date   | Presenter | Topic
+-------|-----------|------
+10 Sep | Topher Weiss-Lehman | Dispersal evolution in range shifts
+17 Sep | Tom Radomski | Phylogenetic simulations of elevational ranges
+24 Sep | Jeremy Chacon | Rate of evolution of antibiotic resistance in mutualistic communities
+ 1 Oct | Matt Michalska-Smith | TBA
+ 8 Oct | Alex Strauss | Dispersal of vectors and disease transmission
+15 Oct | |
+22 Oct | Lauren Sullivan | TBA
+29 Oct | Anna Nagel | Environmentally-dependent reinforcement
+ 5 Nov | |
+12 Nov | |
+19 Nov | |
+26 Nov | Megan Wilcots | Nitrogen cycling
+ 3 Dec | hold |
+10 Dec | hold |
 
 ### Information for presenters
 
