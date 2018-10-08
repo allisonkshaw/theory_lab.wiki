@@ -18,15 +18,12 @@ Date   | Presenter | Topic
 -------|-----------|------
 10 Sep | Topher Weiss-Lehman | Dispersal evolution in range shifts
 17 Sep | Tom Radomski | Phylogenetic simulations of elevational ranges
-24 Sep | Jeremy Chacon | Rate of evolution of antibiotic resistance in mutualistic communities
- 1 Oct | Matt Michalska-Smith | TBA
+ 1 Oct | Matt Michalska-Smith | Competitive load
  8 Oct | Alex Strauss | Dispersal of vectors and disease transmission
-15 Oct | |
-22 Oct | Lauren Sullivan | TBA
-29 Oct | Anna Nagel | Environmentally-dependent reinforcement
- 5 Nov | |
-12 Nov | |
-19 Nov | |
+15 Oct | Yaniv Brandvain | Mating preference with asymmetric hybrid fitness
+22 Oct | Lauren Sullivan | Dispersal and connectivity in MN prairies
+ 5 Nov | Jeremy Chacon | Rate of evolution of antibiotic resistance in mutualistic communities
+12 Nov | Anna Nagel | Environmentally-dependent reinforcement
 26 Nov | Megan Wilcots | Nitrogen cycling
  3 Dec | hold |
 10 Dec | hold |
