@@ -25,7 +25,7 @@ Date   | Presenter | Topic
  5 Nov | Jeremy Chacon | Rate of evolution of antibiotic resistance in mutualistic communities
 12 Nov | Anna Nagel | Environmentally-dependent reinforcement
 26 Nov | Megan Wilcots | Nitrogen cycling
- 3 Dec | hold |
+ 3 Dec | Lauren Sullivan | dispersal and connectivity models of MN prairies
 10 Dec | hold |
 
 ### Information for presenters
