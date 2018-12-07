@@ -24,7 +24,6 @@ Date   | Presenter | Topic
 22 Oct | Lauren Sullivan | Dispersal and connectivity in MN prairies
  5 Nov | Jeremy Chacon | Rate of evolution of antibiotic resistance in mutualistic communities
 12 Nov | Anna Nagel | Environmentally-dependent reinforcement
-26 Nov | Megan Wilcots | Nitrogen cycling
  3 Dec | Lauren Sullivan | dispersal and connectivity models of MN prairies
 10 Dec | Damon Leach | dynamics of small populations
 
