@@ -14,8 +14,8 @@ We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
 ### Schedule at a glance
 
-Date   | Presenter | Topic
--------|-----------|------
+Date   | Location | Presenter | Topic
+-------|----------|-----------|------
 1 Feb 10:00am | 340Q | Welcome Week  | Come meet prospective EEB grad students and chat about theory
 11 Feb | 340Q | | 
 18 Feb | 340L | | 
