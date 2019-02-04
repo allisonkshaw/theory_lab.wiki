@@ -24,10 +24,10 @@ Date   | Location | Presenter | Topic
 11 Mar | 340Q | | 
 25 Mar | 340L | | 
 01 Apr | 340L | | 
-08 Apr | 340Q | | 
+08 Apr | 340L | | 
 15 Apr | 340L | | 
 22 Apr | 340Q | | 
-29 Apr | 340L | | 
+29 Apr | 340Q | | 
 6 May | 340Q | | 
 
 ### Information for presenters
