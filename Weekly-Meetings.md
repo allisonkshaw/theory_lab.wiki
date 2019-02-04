@@ -17,18 +17,18 @@ We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 Date   | Presenter | Topic
 -------|-----------|------
 1 Feb 10:00am | 340Q | Welcome Week  | Come meet prospective EEB grad students and chat about theory
-11 Feb | 340Q | 
-18 Feb | 340L |
-25 Feb | 340Q | 
-04 Mar | 340L | 
-11 Mar | 340Q | 
-25 Mar | 340L |
-01 Apr | 340L | 
-08 Apr | 340Q | 
-15 Apr | 340L | 
-22 Apr | 340Q | 
-29 Apr | 340L |
-6 May | 340Q |
+11 Feb | 340Q | | 
+18 Feb | 340L | | 
+25 Feb | 340Q | | 
+04 Mar | 340L | | 
+11 Mar | 340Q | | 
+25 Mar | 340L | | 
+01 Apr | 340L | | 
+08 Apr | 340Q | | 
+15 Apr | 340L | | 
+22 Apr | 340Q | | 
+29 Apr | 340L | | 
+6 May | 340Q | | 
 
 ### Information for presenters
 
