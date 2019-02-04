@@ -8,24 +8,27 @@ There is also a tab on that spreadsheet where you can introduce yourself to ever
 Students, please consider registering for EEB 8990, section 3 (Theory Under  Construction: Building and Critiquing Biological Models).
 Participation is all that is required for class credit.
 
-## Weekly Meetings (Fall 2018)
+## Weekly Meetings (Spring 2019)
 
-We meet Mondays 3-4pm in 505 Ecology.
+We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
 
 ### Schedule at a glance
 
 Date   | Presenter | Topic
 -------|-----------|------
-10 Sep | Topher Weiss-Lehman | Dispersal evolution in range shifts
-17 Sep | Tom Radomski | Phylogenetic simulations of elevational ranges
- 1 Oct | Matt Michalska-Smith | Competitive load
- 8 Oct | Alex Strauss | Dispersal of vectors and disease transmission
-15 Oct | Yaniv Brandvain | Mating preference with asymmetric hybrid fitness
-22 Oct | Lauren Sullivan | Dispersal and connectivity in MN prairies
- 5 Nov | Jeremy Chacon | Rate of evolution of antibiotic resistance in mutualistic communities
-12 Nov | Anna Nagel | Environmentally-dependent reinforcement
- 3 Dec | Lauren Sullivan | dispersal and connectivity models of MN prairies
-10 Dec | Damon Leach | dynamics of small populations
+1 Feb 10:00am | 340Q | Welcome Week  | Come meet prospective EEB grad students and chat about theory
+11 Feb | 340Q | 
+18 Feb | 340L |
+25 Feb | 340Q | 
+04 Mar | 340L | 
+11 Mar | 340Q | 
+25 Mar | 340L |
+01 Apr | 340L | 
+08 Apr | 340Q | 
+15 Apr | 340L | 
+22 Apr | 340Q | 
+29 Apr | 340L |
+6 May | 340Q |
 
 ### Information for presenters
 
