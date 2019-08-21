@@ -1,34 +1,18 @@
 # UMN Theoretical Biology
 
-[General information about our theory group is here.](http://eeg.github.io/theory_lab)
+[General information about our theory group is here.](http://allisonkshaw.github.io/theory_lab)
 
 [To present your work, sign up on the spreadsheet here.](https://docs.google.com/a/umn.edu/spreadsheets/d/11_JGMZdEAvOiPSJXFRL7ziXp_SZOE1LhVGsm4a_NqWc/edit#gid=0)
-There is also a tab on that spreadsheet where you can introduce yourself to everyone.
 
-Students, please consider registering for EEB 8990, section 3 (Theory Under  Construction: Building and Critiquing Biological Models).
-Participation is all that is required for class credit.
+## Weekly Meetings (Fall 2019)
 
-## Weekly Meetings (Spring 2019)
-
-We meet Mondays 3-4pm, in either 340-L or 340-Q Ecology.
+We meet Mondays 3-4pm, in 340-Q Ecology.
 
 ### Schedule at a glance
 
-Date   | Location | Presenter | Topic
--------|----------|-----------|------
-1 Feb 10:00am | 340Q | Welcome Week  | Come meet prospective EEB grad students and chat about theory
-11 Feb | 340Q | | 
-18 Feb | 340L | | 
-25 Feb | 340Q | | 
-04 Mar | 340L | | 
-11 Mar | 340Q | | 
-25 Mar | 340L | | 
-01 Apr | 340L | | 
-08 Apr | 340L | | 
-15 Apr | 340L | | 
-22 Apr | 340Q | | 
-29 Apr | 340Q | | 
-6 May | 340Q | | 
+Date   | Presenter | Topic
+-------|-----------|------
+16 Sep | TBD | TBD
 
 ### Information for presenters
 
