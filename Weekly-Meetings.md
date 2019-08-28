@@ -12,7 +12,11 @@ We meet Mondays 3-4pm, in 340-Q Ecology.
 
 Date   | Presenter | Topic
 -------|-----------|------
-16 Sep | TBD | TBD
+23 Sep | TBD | TBD
+ 7 Oct | TBD | TBD
+11 Nov | TBD | TBD
+25 Nov | TBD | TBD
+ 9 Dec | TBD | TBD
 
 ### Information for presenters
 
