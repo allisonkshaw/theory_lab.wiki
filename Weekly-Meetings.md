@@ -13,10 +13,18 @@ We meet Mondays 3-4pm, in 340-Q Ecology.
 Date   | Presenter | Topic
 -------|-----------|------
 23 Sep | Matt Michalska-Smith | Inferring microbial interactions from co-culture experiments
+30 Sep | NA | theory workshop
  7 Oct | Alex Strauss | Effects of vectors' natal preferences on the spread of disease
+14 Oct | NA | theory workshop
+21 Oct | TBD | TBD
+28 Oct | TBD | TBD
+ 4 Nov | NA | theory workshop
 11 Nov | Michael Travisano | Fitness trade-offs in directed mutation
+18 Nov | NA | theory workshop
 25 Nov | Amy Waananen | Effects of reproductive synchrony on pollen dispersal
+ 2 Dec | NA | theory workshop
  9 Dec | TBD | TBD
+16 Dec | TBD | TBD
 
 ### Information for presenters
 
