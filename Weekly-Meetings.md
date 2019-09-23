@@ -26,9 +26,13 @@ Date   | Presenter | Topic
  9 Dec | TBD | TBD
 16 Dec | TBD | TBD
 
+### Format
+
+Theory group alternates between two formats: presentations (see below) and workshops. During workshop weeks, anyone is welcome to stop by to work on their own, to brainstorm ideas, or just watch others do theory.
+
 ### Information for presenters
 
-These are NOT meant to be polished presentations, but rather updates on work in progress, ideally with questions to solicit feedback and stimulate discussion.
+Theory group presentations should NOT be polished presentations, but rather updates on work in progress, ideally with questions to solicit feedback and stimulate discussion.
 
 Before you present, please think through what kind of feedback you would find most helpful and how you could steer the audience in that direction.  A good general strategy for conveying your vision is: (1) brief background on your question and its context, (2) a description of your model's components, drawn as a picture, and then (3) the model equations, written out on the blackboard as you explain them.
 
