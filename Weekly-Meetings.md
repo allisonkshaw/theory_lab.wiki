@@ -18,13 +18,12 @@ Date   | Presenter | Topic
 14 Oct | NA | theory workshop
 21 Oct | TBD | TBD
 28 Oct | TBD | TBD
- 4 Nov | NA | theory workshop
+ 4 Nov | George Heimpel	 | A stage-structured matrix model for dipteran nest parasites of birds
 11 Nov | Michael Travisano | Fitness trade-offs in directed mutation
-18 Nov | NA | theory workshop
+18 Nov | TBD | TBD
 25 Nov | Amy Waananen | Effects of reproductive synchrony on pollen dispersal
- 2 Dec | NA | theory workshop
+ 2 Dec | TBD | TBD
  9 Dec | TBD | TBD
-16 Dec | TBD | TBD
 
 ### Format
 
