@@ -16,8 +16,8 @@ Date   | Presenter | Topic
 30 Sep | NA | theory workshop
  7 Oct | Alex Strauss | Effects of vectors' natal preferences on the spread of disease
 14 Oct | NA | theory workshop
-21 Oct | TBD | TBD
-28 Oct | TBD | TBD
+21 Oct | NA | theory workshop
+28 Oct | Yaniv Brandvain | polyembryony
  4 Nov | George Heimpel	 | A stage-structured matrix model for dipteran nest parasites of birds
 11 Nov | Michael Travisano | Fitness trade-offs in directed mutation
 18 Nov | TBD | TBD
