@@ -1,4 +1,12 @@
 Products from past Theory Group presentations:
+* Hammarlund SP, Chacón JM, Harcombe WR (2019) A shared limiting resource leads to competitive exclusion in a cross‐feeding system. Environmetal Microbiology 21(2):759-771.
+[doi:10.1111/1462-2920.14493](https://doi.org/10.1111/1462-2920.14493)
+* Leverett LD, Shaw AK (2019) Facilitation and competition interact with seed dormancy to affect population dynamics in annual plants. Population Ecology 61(4): 457-468. 
+[doi:10.1002/1438-390X.12021](https://doi.org/10.1002/1438-390X.12021)
+* Shoemaker LG, Hayhurst E, Weiss-Lehman C, Strauss AT, Porath-Krause A, Borer E, Seabloom E, Shaw AK (2019) Pathogens manipulate the preference of Vectors, slowing disease spread in a multi-host system. Ecology Letters 22 (7): 1115-1125. 
+[doi:10.1111/ele.13268](https://doi.org/10.1111/ele.13268)
+* Chacón JM, Möbius W, Harcombe WR (2018) The spatial and metabolic basis of colony size variation. The ISME Journal 12:669-680.
+[doi:10.1038/s41396-017-0038-0](https://doi.org/10.1038/s41396-017-0038-0)
 * Rebolleda-Gómez M, Travisano M (2018) The Cost of Being Big: Local Competition, Importance of Dispersal, and Experimental Evolution of Reversal to Unicellularity. The American Naturalist 192(6): 731-744.  [doi:10.1086/700095](https://doi.org/10.1086/700095)
 * Meyer K, Hoyer-Leitzel A, Iams S, Klasky I, Lee V, Ligtenberg S, Bussmann E, and Zeeman ML (2018) Quantifying resilience to recurrent ecosystem disturbances using flow-kick dynamics. Nature Sustainability 1(11):671-678. [doi:10.1038/s41893-018-0168-z](https://doi.org/10.1038/s41893-018-0168-z)
 * Terui A, Ishiyama N, Urabe H, Ono D, Finlay JC, Nakamura F (2018) PNAS 115(26): E5963-E5969; [doi:10.1073/pnas.1800060115](https://doi.org/10.1073/pnas.1800060115)
