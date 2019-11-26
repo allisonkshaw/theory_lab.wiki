@@ -22,8 +22,8 @@ Date   | Presenter | Topic
 11 Nov | Michael Travisano | Fitness trade-offs in directed mutation
 18 Nov | NA | theory workshop
 25 Nov | Amy Waananen | Effects of reproductive synchrony on pollen dispersal
- 2 Dec | TBD | TBD
- 9 Dec | TBD | TBD
+ 2 Dec | NA | theory workshop
+ 9 Dec | Allison Shaw | Effect of pathogens/symbionts on host population spread
 
 ### Format
 
