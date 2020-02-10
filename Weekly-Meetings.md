@@ -17,12 +17,12 @@ Date   | Presenter | Topic
 24-Feb | Adrian Moore | Method: Dynamic Energy Budget modeling 
 2-Mar | Allison Shaw | Effect of pathogens/symbionts on host population spread
 9-Mar | none | spring break	
-16-Mar | TBD | 
-23-Mar | TBD | 
+16-Mar | Yaniv Brandvain | Method: SLiMulating realistic eco-evo genomic models
+23-Mar | Adrian Moore | DEB-IBM for freshwater mussel population risk assessment
 30-Mar | TBD | 
 6-Apr | TBD | 
-13-Apr | TBD | 		
-20-Apr | TBD | 
+13-Apr | Naven Narayanan | The role of movement in mutualism
+20-Apr | Sang Lee | The role of fluid flow on bacterial interactions
 27-Apr | Amanda Gorton | Modelling plant dispersal in urban environments
 
 ### Format
