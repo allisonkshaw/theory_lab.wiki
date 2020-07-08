@@ -4,7 +4,7 @@
 
 [To present your work, sign up on the spreadsheet here.](https://docs.google.com/a/umn.edu/spreadsheets/d/11_JGMZdEAvOiPSJXFRL7ziXp_SZOE1LhVGsm4a_NqWc/edit#gid=0)
 
-## Weekly Meetings (Spring 2020)
+## Weekly Meetings (Fall 2020)
 
 We meet Mondays 3-4pm, in 340-Q Ecology.
 
@@ -12,18 +12,8 @@ We meet Mondays 3-4pm, in 340-Q Ecology.
 
 Date   | Presenter | Topic
 -------|-----------|------
-10-Feb | Jeremy Chacon | method: genome-scale metabolic modeling
-17-Feb | Clarence Lehman | Method: New approachs for individual-based models
-24-Feb | Adrian Moore | Method: Dynamic Energy Budget modeling 
-2-Mar | Allison Shaw | Effect of pathogens/symbionts on host population spread
-9-Mar | none | spring break	
-16-Mar | Yaniv Brandvain | Method: SLiMulating realistic eco-evo genomic models
-23-Mar | Adrian Moore | DEB-IBM for freshwater mussel population risk assessment
-30-Mar | TBD | 
-6-Apr | TBD | 
-13-Apr | Naven Narayanan | The role of movement in mutualism
-20-Apr | Sang Lee | The role of fluid flow on bacterial interactions
-27-Apr | Amanda Gorton | Modelling plant dispersal in urban environments
+TBD | TBD | TBD
+
 
 ### Format
 
