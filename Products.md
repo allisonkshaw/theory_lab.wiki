@@ -1,4 +1,9 @@
 Products from past Theory Group presentations:
+* Leach D, Shaw AK, Weiss-Lehman C (2020) "Stochasticity in social structure and mating system drive extinction risk." Ecosphere 11(2): e03038.
+[doi:10.1002/ecs2.3038](http://dx.doi.org/10.1002/ecs2.3038)
+* Weiss-Lehman C, Shaw AK (2020) "Spatial population structure determines extinction dynamics in climate-induced range shifts." American Naturalist 195(1): 31-42.
+[doi:10.1086/706259](https://www.journals.uchicago.edu/doi/abs/10.1086/706259)
+* Flagel L, Brandvain Y, Schrider DR (2019) "The Unreasonable Effectiveness of Convolutional Neural Networks in Population Genetic Inference." Molecular Biology and Evolution 36(2): 220–238 [doi:10.1093/molbev/msy224](https://doi.org/10.1093/molbev/msy224)
 * Hammarlund SP, Chacón JM, Harcombe WR (2019) A shared limiting resource leads to competitive exclusion in a cross‐feeding system. Environmetal Microbiology 21(2):759-771.
 [doi:10.1111/1462-2920.14493](https://doi.org/10.1111/1462-2920.14493)
 * Leverett LD, Shaw AK (2019) Facilitation and competition interact with seed dormancy to affect population dynamics in annual plants. Population Ecology 61(4): 457-468. 
