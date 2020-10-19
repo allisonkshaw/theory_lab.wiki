@@ -14,10 +14,7 @@ Date   | Presenter | Topic
 -------|-----------|------
 14-Sept | Jeremy and Amanda | testing out theory group on zoom
 21-Sept | yaniv | how and why to use SLiM for realistic forward time simulate eco-evo proceses
-28-Sept | TBD | TBD		
-5-Oct | Jeremy | TBD
-12-Oct | TBD | TBD	
-19-Oct | TBD | TBD	
+5-Oct | Jeremy | microbes, niche breadth, and toxins
 26-Oct | TBD | TBD	
 2-Nov | naven | some preliminary results from a model incorporating mutualism and species dispersal
 9-Nov | TBD | TBD	
