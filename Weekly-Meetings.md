@@ -15,15 +15,9 @@ Date   | Presenter | Topic
 14-Sept | Jeremy and Amanda | testing out theory group on zoom
 21-Sept | yaniv | how and why to use SLiM for realistic forward time simulate eco-evo proceses
 5-Oct | Jeremy | microbes, niche breadth, and toxins
-26-Oct | TBD | TBD	
 2-Nov | naven | some preliminary results from a model incorporating mutualism and species dispersal
-9-Nov | TBD | TBD	
-16-Nov | TBD | TBD	
 23-Nov | Kia | Analyzing a 4d representation of a game theoretic model
-30-Nov | TBD | TBD	
 7-Dec | Adrian Moore | Modeling fish host - mussel larvae interactions in an indivdiual-based model
-13-Dec | dennis | TBD
-TBD | TBD | TBD
 
 
 ### Format
