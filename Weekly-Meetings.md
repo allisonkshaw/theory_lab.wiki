@@ -4,7 +4,7 @@
 
 [To present your work, sign up on the spreadsheet here.](https://docs.google.com/a/umn.edu/spreadsheets/d/11_JGMZdEAvOiPSJXFRL7ziXp_SZOE1LhVGsm4a_NqWc/edit#gid=0)
 
-## Weekly Meetings (Fall 2020)
+## Weekly Meetings (Spring 2021)
 
 We meet Mondays 3-4pm, in 340-Q Ecology.
 
@@ -12,13 +12,9 @@ We meet Mondays 3-4pm, in 340-Q Ecology.
 
 Date   | Presenter | Topic
 -------|-----------|------
-14-Sept | Jeremy and Amanda | testing out theory group on zoom
-21-Sept | yaniv | how and why to use SLiM for realistic forward time simulate eco-evo proceses
-5-Oct | Jeremy | microbes, niche breadth, and toxins
-2-Nov | naven | some preliminary results from a model incorporating mutualism and species dispersal
-23-Nov | Kia | Analyzing a 4d representation of a game theoretic model
-7-Dec | Adrian Moore | Modeling fish host - mussel larvae interactions in an indivdiual-based model
-
+25-Jan | Dennis Kim | TBD
+29-Mar | Andrew Tilman | TBD
+26-Apr | Martha Torstenson | TBD
 
 ### Format
 
