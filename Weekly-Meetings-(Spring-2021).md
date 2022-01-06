@@ -12,10 +12,13 @@ We meet Mondays 3-4pm, in 340-Q Ecology.
 
 Date   | Presenter | Topic
 -------|-----------|------
-25-Jan | Dennis Kim | TBD
-29-Mar | Andrew Tilman | TBD
-26-Apr | Martha Torstenson | TBD
-
+25-Jan | Dennis Kim | The combined effects of two strategies of host resistance to parasite infection - Migration and Tolerance - shape host behavior	
+8-Mar | Matt Michalska-Smith | Relating contact network structure to the spread of disease
+15-Mar | Pu Wang | ciliate aggregation simulation
+22-Mar | Rodrigo ZG | netlogo simulation
+29-Mar | Andrew Tilman | 
+12-Apr | Kia Seehafer | Interpreting a game theoretic model plotted in 4 dimensions
+26-Apr | Martha Torstenson | Evolution of virulence
 ### Format
 
 Theory group rotates between three formats: presentations, methods sessions, and workshops (see below). 
