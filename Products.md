@@ -1,4 +1,6 @@
 Products from past Theory Group presentations:
+* Sullivan LL, Michalska-Smith MJ, Sperry KP, Moeller DA, Shaw AK (2021) "Consequences of ignoring dispersal variation in network models for landscape connectivity." Conservation Biology 35(3): 944-954. 
+[doi:10.1111/cobi.13640](https://doi.org/10.1111/cobi.13640)
 * Leach D, Shaw AK, Weiss-Lehman C (2020) "Stochasticity in social structure and mating system drive extinction risk." Ecosphere 11(2): e03038.
 [doi:10.1002/ecs2.3038](http://dx.doi.org/10.1002/ecs2.3038)
 * Weiss-Lehman C, Shaw AK (2020) "Spatial population structure determines extinction dynamics in climate-induced range shifts." American Naturalist 195(1): 31-42.
